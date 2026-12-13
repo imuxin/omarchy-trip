@@ -5,6 +5,12 @@
 ## 目录索引
 
 ### 📦 软件包与工具链（`packages/`）
+- [本地编译安装 Clash Nyanpasu](packages/clash-nyanpasu-install.md)
+  - 准备源码构建环境、生成 Deb 并封装为 pacman 管理的本地包
+  - 记录版本限制、桌面入口处理和安装验证
+- [Clash TUN 未生效排查](packages/clash-tun.md)
+  - 排查内核权限、TUN 网卡和官方服务模式
+  - 区分 TUN 未启动与全局代理组选中 `DIRECT` 导致的直连
 - [Mise 懒加载机制解析与未安装工具清理](packages/mise-cleanup.md)
   - 为什么 Omarchy 会内置大量 `mise`（`lazy = true`）命令及 shims
   - 彻底移除本地 `cursor-agent` 与 `copilot` 包及缓存
