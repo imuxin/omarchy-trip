@@ -17,9 +17,10 @@
   - 通过 `~/.config/mise/config.toml` 的 `disable_tools` 清理所有未安装命令的 shim 链接
 
 ### ⌨️ 快捷键与终端（`keybindings/`）
-- [Hyprland 快捷键覆盖（Cmd/Ctrl 调整）](keybindings/hyprland-overrides.md)
+- [Hyprland 快捷键覆盖（Cmd/Ctrl 与截图）](keybindings/hyprland-overrides.md)
   - `Cmd/Super + Space` 与 `Ctrl + Space` 互换（输入法切换 ↔ Omarchy 菜单）
   - 将快捷键速查菜单从 `Cmd/Super + K` 移至 `Ctrl + K`，释放 `Cmd/Super + K`
+  - 使用 `Print Screen` 或 `Super + Shift + 2` 截图并复制，`Super + Shift + 3` 截图并保存
 - [Foot 终端配置（Cmd + K 清屏）](keybindings/terminal-foot.md)
   - 在 `foot.ini` 中配置 `Mod4+k` 发送 `Ctrl+L`（`\x0c`）清除终端上下文
 

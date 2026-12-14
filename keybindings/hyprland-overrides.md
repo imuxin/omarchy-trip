@@ -1,4 +1,4 @@
-# Hyprland 快捷键覆盖（Cmd/Ctrl 调整）
+# Hyprland 快捷键覆盖（Cmd/Ctrl 与截图）
 
 配置文件：`~/.config/hypr/bindings.lua`
 
@@ -36,7 +36,27 @@ hl.unbind("CTRL + K")
 o.bind("CTRL + K", "Keybindings", "omarchy-menu-keybindings")
 ```
 
+## 3. 截图：复制或保存
+
+Omarchy 默认使用 `PRINT` 和 `SUPER + CTRL + ALT + C` 截图；本机的 `omasnap` 默认会保存并复制截图。下面的覆盖用 `PRINT` 或 `SUPER + SHIFT + 2` 只复制截图，用 `SUPER + SHIFT + 3` 保存截图。`copy` 和 `save` 模式均不打开截图后的预览或标注界面。
+
+```lua
+hl.unbind("PRINT")
+hl.unbind("SUPER + CTRL + ALT + C")
+hl.unbind("SUPER + SHIFT + 2")
+hl.unbind("SUPER + SHIFT + code:11")
+hl.unbind("SUPER + SHIFT + 3")
+hl.unbind("SUPER + SHIFT + code:12")
+o.bind("PRINT", "Copy screenshot", "omarchy-capture-screenshot copy")
+o.bind("SUPER + SHIFT + 2", "Copy screenshot", "omarchy-capture-screenshot copy")
+o.bind("SUPER + SHIFT + 3", "Save screenshot", "omarchy-capture-screenshot save")
+```
+
+默认的 `SUPER + SHIFT + 2/3` 用于将窗口移到工作区 2/3，底层分别以物理按键 `code:11/12` 绑定，因此也要解除这些绑定；改成截图后，原窗口移动快捷键不再生效。取消这些个人覆盖并重新加载，即可恢复 Omarchy 默认绑定。
+
 ## 生效与排查
+
+修改后运行 `hyprctl reload` 重新加载配置。
 
 - 查看当前生效的快捷键列表：
 
